@@ -21223,6 +21223,82 @@
     "isHorizontal": false,
     "power": 5
   },
+  "※BP04-CR01JP": {
+    "id": "※BP04-CR01JP",
+    "face": {
+      "front": {
+        "name": "Twilight Sparkle BP04-CR01JP",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR01JP.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Twilight Sparkle BP04-CR01JP",
+    "type": "Character",
+    "cost": 4,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 5
+  },
+  "※BP04-CR01P": {
+    "id": "※BP04-CR01P",
+    "face": {
+      "front": {
+        "name": "Twilight Sparkle BP04-CR01P",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR01P.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Twilight Sparkle BP04-CR01P",
+    "type": "Character",
+    "cost": 4,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 5
+  },
+  "※BP04-CR01P2": {
+    "id": "※BP04-CR01P2",
+    "face": {
+      "front": {
+        "name": "Twilight Sparkle BP04-CR01P2",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR01P2.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Twilight Sparkle BP04-CR01P2",
+    "type": "Character",
+    "cost": 4,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 5
+  },
+  "※BP04-CR01P3": {
+    "id": "※BP04-CR01P3",
+    "face": {
+      "front": {
+        "name": "Twilight Sparkle BP04-CR01P3",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR01P3.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Twilight Sparkle BP04-CR01P3",
+    "type": "Character",
+    "cost": 4,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 5
+  },
   "※BP04-CR02": {
     "id": "※BP04-CR02",
     "face": {
@@ -21235,6 +21311,63 @@
       }
     },
     "name": "Fluttershy BP04-CR02",
+    "type": "Character",
+    "cost": 6,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 7
+  },
+  "※BP04-CR02JP": {
+    "id": "※BP04-CR02JP",
+    "face": {
+      "front": {
+        "name": "Fluttershy BP04-CR02JP",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR02JP.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Fluttershy BP04-CR02JP",
+    "type": "Character",
+    "cost": 6,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 7
+  },
+  "※BP04-CR02P": {
+    "id": "※BP04-CR02P",
+    "face": {
+      "front": {
+        "name": "Fluttershy BP04-CR02P",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR02P.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Fluttershy BP04-CR02P",
+    "type": "Character",
+    "cost": 6,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 7
+  },
+  "※BP04-CR02P3": {
+    "id": "※BP04-CR02P3",
+    "face": {
+      "front": {
+        "name": "Fluttershy BP04-CR02P3",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR02P3.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Fluttershy BP04-CR02P3",
     "type": "Character",
     "cost": 6,
     "set": "BP04",
@@ -21261,6 +21394,82 @@
     "isHorizontal": false,
     "power": 3
   },
+  "※BP04-CR03JP": {
+    "id": "※BP04-CR03JP",
+    "face": {
+      "front": {
+        "name": "Pinkie Pie BP04-CR03JP",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR03JP.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pinkie Pie BP04-CR03JP",
+    "type": "Character",
+    "cost": 2,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 3
+  },
+  "※BP04-CR03P": {
+    "id": "※BP04-CR03P",
+    "face": {
+      "front": {
+        "name": "Pinkie Pie BP04-CR03P",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR03P.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pinkie Pie BP04-CR03P",
+    "type": "Character",
+    "cost": 2,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 3
+  },
+  "※BP04-CR03P2": {
+    "id": "※BP04-CR03P2",
+    "face": {
+      "front": {
+        "name": "Pinkie Pie BP04-CR03P2",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR03P2.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pinkie Pie BP04-CR03P2",
+    "type": "Character",
+    "cost": 2,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 3
+  },
+  "※BP04-CR03P3": {
+    "id": "※BP04-CR03P3",
+    "face": {
+      "front": {
+        "name": "Pinkie Pie BP04-CR03P3",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR03P3.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pinkie Pie BP04-CR03P3",
+    "type": "Character",
+    "cost": 2,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 3
+  },
   "※BP04-CR04": {
     "id": "※BP04-CR04",
     "face": {
@@ -21273,6 +21482,63 @@
       }
     },
     "name": "Applejack BP04-CR04",
+    "type": "Character",
+    "cost": 2,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 3
+  },
+  "※BP04-CR04JP": {
+    "id": "※BP04-CR04JP",
+    "face": {
+      "front": {
+        "name": "Applejack BP04-CR04JP",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR04JP.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Applejack BP04-CR04JP",
+    "type": "Character",
+    "cost": 2,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 3
+  },
+  "※BP04-CR04P": {
+    "id": "※BP04-CR04P",
+    "face": {
+      "front": {
+        "name": "Applejack BP04-CR04P",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR04P.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Applejack BP04-CR04P",
+    "type": "Character",
+    "cost": 2,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 3
+  },
+  "※BP04-CR04P3": {
+    "id": "※BP04-CR04P3",
+    "face": {
+      "front": {
+        "name": "Applejack BP04-CR04P3",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR04P3.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Applejack BP04-CR04P3",
     "type": "Character",
     "cost": 2,
     "set": "BP04",
@@ -21299,6 +21565,63 @@
     "isHorizontal": false,
     "power": 6
   },
+  "※BP04-CR05JP": {
+    "id": "※BP04-CR05JP",
+    "face": {
+      "front": {
+        "name": "Rainbow Dash BP04-CR05JP",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR05JP.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rainbow Dash BP04-CR05JP",
+    "type": "Character",
+    "cost": 5,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 6
+  },
+  "※BP04-CR05P": {
+    "id": "※BP04-CR05P",
+    "face": {
+      "front": {
+        "name": "Rainbow Dash BP04-CR05P",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR05P.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rainbow Dash BP04-CR05P",
+    "type": "Character",
+    "cost": 5,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 6
+  },
+  "※BP04-CR05P3": {
+    "id": "※BP04-CR05P3",
+    "face": {
+      "front": {
+        "name": "Rainbow Dash BP04-CR05P3",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR05P3.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rainbow Dash BP04-CR05P3",
+    "type": "Character",
+    "cost": 5,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 6
+  },
   "※BP04-CR06": {
     "id": "※BP04-CR06",
     "face": {
@@ -21311,6 +21634,82 @@
       }
     },
     "name": "Rarity BP04-CR06",
+    "type": "Character",
+    "cost": 3,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 4
+  },
+  "※BP04-CR06JP": {
+    "id": "※BP04-CR06JP",
+    "face": {
+      "front": {
+        "name": "Rarity BP04-CR06JP",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR06JP.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rarity BP04-CR06JP",
+    "type": "Character",
+    "cost": 3,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 4
+  },
+  "※BP04-CR06P": {
+    "id": "※BP04-CR06P",
+    "face": {
+      "front": {
+        "name": "Rarity BP04-CR06P",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR06P.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rarity BP04-CR06P",
+    "type": "Character",
+    "cost": 3,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 4
+  },
+  "※BP04-CR06P2": {
+    "id": "※BP04-CR06P2",
+    "face": {
+      "front": {
+        "name": "Rarity BP04-CR06P2",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR06P2.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rarity BP04-CR06P2",
+    "type": "Character",
+    "cost": 3,
+    "set": "BP04",
+    "rarity": "※CR",
+    "isHorizontal": false,
+    "power": 4
+  },
+  "※BP04-CR06P3": {
+    "id": "※BP04-CR06P3",
+    "face": {
+      "front": {
+        "name": "Rarity BP04-CR06P3",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://valcur.github.io/TCG-Arena-MLP/images/BP04/BP04-xCR06P3.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rarity BP04-CR06P3",
     "type": "Character",
     "cost": 3,
     "set": "BP04",

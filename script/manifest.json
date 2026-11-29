@@ -10025,6 +10025,42 @@
     "originalSize": "780x1090",
     "downloadedAt": "2026-10-19T13:44:28.944Z"
   },
+  "※BP04-CR01JP": {
+    "file": "BP04/BP04-xCR01JP.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR01JP.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1089",
+    "downloadedAt": "2026-11-29T15:31:17.614Z"
+  },
+  "※BP04-CR01P": {
+    "file": "BP04/BP04-xCR01P.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR01P.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1101",
+    "downloadedAt": "2026-11-29T15:31:17.652Z"
+  },
+  "※BP04-CR01P2": {
+    "file": "BP04/BP04-xCR01P2.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR01P2.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1099",
+    "downloadedAt": "2026-11-29T15:31:17.666Z"
+  },
+  "※BP04-CR01P3": {
+    "file": "BP04/BP04-xCR01P3.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR01P3.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1091",
+    "downloadedAt": "2026-11-29T15:31:17.947Z"
+  },
   "※BP04-CR02": {
     "file": "BP04/BP04-xCR02.webp",
     "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR02.webp",
@@ -10033,6 +10069,33 @@
     "cropped": false,
     "originalSize": "780x1090",
     "downloadedAt": "2026-10-19T13:44:29.169Z"
+  },
+  "※BP04-CR02JP": {
+    "file": "BP04/BP04-xCR02JP.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR02JP.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1090",
+    "downloadedAt": "2026-11-29T15:31:17.867Z"
+  },
+  "※BP04-CR02P": {
+    "file": "BP04/BP04-xCR02P.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR02P.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1095",
+    "downloadedAt": "2026-11-29T15:31:18.018Z"
+  },
+  "※BP04-CR02P3": {
+    "file": "BP04/BP04-xCR02P3.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR02P3.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1091",
+    "downloadedAt": "2026-11-29T15:31:17.917Z"
   },
   "※BP04-CR03": {
     "file": "BP04/BP04-xCR03.webp",
@@ -10043,6 +10106,42 @@
     "originalSize": "780x1090",
     "downloadedAt": "2026-10-19T13:44:29.260Z"
   },
+  "※BP04-CR03JP": {
+    "file": "BP04/BP04-xCR03JP.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR03JP.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1090",
+    "downloadedAt": "2026-11-29T15:31:18.100Z"
+  },
+  "※BP04-CR03P": {
+    "file": "BP04/BP04-xCR03P.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR03P.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1103",
+    "downloadedAt": "2026-11-29T15:31:18.210Z"
+  },
+  "※BP04-CR03P2": {
+    "file": "BP04/BP04-xCR03P2.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR03P2.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1070",
+    "downloadedAt": "2026-11-29T15:31:18.236Z"
+  },
+  "※BP04-CR03P3": {
+    "file": "BP04/BP04-xCR03P3.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR03P3.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1090",
+    "downloadedAt": "2026-11-29T15:31:18.262Z"
+  },
   "※BP04-CR04": {
     "file": "BP04/BP04-xCR04.webp",
     "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR04.webp",
@@ -10051,6 +10150,33 @@
     "cropped": false,
     "originalSize": "780x1090",
     "downloadedAt": "2026-10-19T13:44:29.335Z"
+  },
+  "※BP04-CR04JP": {
+    "file": "BP04/BP04-xCR04JP.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR04JP.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1088",
+    "downloadedAt": "2026-11-29T15:31:18.336Z"
+  },
+  "※BP04-CR04P": {
+    "file": "BP04/BP04-xCR04P.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR04P.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1091",
+    "downloadedAt": "2026-11-29T15:31:18.740Z"
+  },
+  "※BP04-CR04P3": {
+    "file": "BP04/BP04-xCR04P3.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR04P3.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1090",
+    "downloadedAt": "2026-11-29T15:31:18.498Z"
   },
   "※BP04-CR05": {
     "file": "BP04/BP04-xCR05.webp",
@@ -10061,6 +10187,33 @@
     "originalSize": "780x1090",
     "downloadedAt": "2026-10-19T13:44:29.461Z"
   },
+  "※BP04-CR05JP": {
+    "file": "BP04/BP04-xCR05JP.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR05JP.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1087",
+    "downloadedAt": "2026-11-29T15:31:18.484Z"
+  },
+  "※BP04-CR05P": {
+    "file": "BP04/BP04-xCR05P.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR05P.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1093",
+    "downloadedAt": "2026-11-29T15:31:18.557Z"
+  },
+  "※BP04-CR05P3": {
+    "file": "BP04/BP04-xCR05P3.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR05P3.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1089",
+    "downloadedAt": "2026-11-29T15:31:18.756Z"
+  },
   "※BP04-CR06": {
     "file": "BP04/BP04-xCR06.webp",
     "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR06.webp",
@@ -10069,6 +10222,42 @@
     "cropped": false,
     "originalSize": "780x1090",
     "downloadedAt": "2026-10-19T13:44:29.513Z"
+  },
+  "※BP04-CR06JP": {
+    "file": "BP04/BP04-xCR06JP.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR06JP.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1089",
+    "downloadedAt": "2026-11-29T15:31:18.737Z"
+  },
+  "※BP04-CR06P": {
+    "file": "BP04/BP04-xCR06P.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR06P.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1092",
+    "downloadedAt": "2026-11-29T15:31:18.803Z"
+  },
+  "※BP04-CR06P2": {
+    "file": "BP04/BP04-xCR06P2.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR06P2.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1094",
+    "downloadedAt": "2026-11-29T15:31:18.969Z"
+  },
+  "※BP04-CR06P3": {
+    "file": "BP04/BP04-xCR06P3.webp",
+    "source": "https://fls-a2841c3f-fe05-483e-b40d-dfcab0102e85.laravel.cloud/BP04/BP04-xCR06P3.webp",
+    "pattern": "set/exact",
+    "rotated": false,
+    "cropped": false,
+    "originalSize": "780x1089",
+    "downloadedAt": "2026-11-29T15:31:18.993Z"
   },
   "※BP04-CR07": {
     "file": "BP04/BP04-xCR07.webp",
