@@ -1,16 +1,16 @@
-# Mise à jour des cartes MLP — 2026-11-29 15:31 UTC
+# Mise à jour des cartes MLP — 2026-12-06 15:38 UTC
 
-Export ponyrec du 2026-11-29T15:31:16+00:00
+Export ponyrec du 2026-12-06T15:38:33+00:00
 
 | | |
 |---|---|
 | Sets traités | BP01, BP02, BP03, BP04, PR, SD01, TK, BP05, SD02 |
-| Cartes dans cards.json | 1289 (avant : 1268) |
-| Nouvelles cartes | 21 |
+| Cartes dans cards.json | 1289 (avant : 1289) |
+| Nouvelles cartes | 0 |
 | Alias (anciens IDs) | 18 dont 0 créés ce run |
 | 🌐 Nouveaux codes à traduire | 0 |
-| Images téléchargées | 21 |
-| Images déjà présentes | 1268 |
+| Images téléchargées | 0 |
+| Images déjà présentes | 1289 |
 | Cartes sans image | 0 |
 | ❌ Erreurs | 0 |
 | ⚠️ Avertissements | 2 |
@@ -21,12 +21,6 @@ Export ponyrec du 2026-11-29T15:31:16+00:00
 
 - `BP04` — 212 dans l'export, 191 annoncées
 - `PR` — 21 dans l'export, 15 annoncées
-
-## ℹ️ Motifs d'URL qui ont fonctionné (ce run)
-
-`dossier/nom` — dossier : set = setCode de l'export, prefixe = début de l'ID · nom : tiret-0 = `BP01-C-002`, exact = `BP01-C02`
-
-- `set/exact` : 21
 
 ## 🪙 Tokens : lien avec les cartes qui les créent
 
@@ -238,7 +232,3 @@ Textes qui mentionnent "Rarity's Present" (7) :
 - `※BP04-CR12` (tcgData.effects[1].text) : Put 1 <Rarity's Present> on each Character in your Adventure Area.
 - `※BP04-ER03D` (tcgData.inspireEffect) : … put 1 <Twilight Sparkle's Present> or <Rarity's Present> on it.
 - `※BP04-ER03N` (tcgData.inspireEffect) : … put 1 <Twilight Sparkle's Present> or <Rarity's Present> on it.
-
-## ➕ Nouvelles cartes (21)
-
-`※BP04-CR01JP`, `※BP04-CR01P`, `※BP04-CR01P2`, `※BP04-CR01P3`, `※BP04-CR02JP`, `※BP04-CR02P`, `※BP04-CR02P3`, `※BP04-CR03JP`, `※BP04-CR03P`, `※BP04-CR03P2`, `※BP04-CR03P3`, `※BP04-CR04JP`, `※BP04-CR04P`, `※BP04-CR04P3`, `※BP04-CR05JP`, `※BP04-CR05P`, `※BP04-CR05P3`, `※BP04-CR06JP`, `※BP04-CR06P`, `※BP04-CR06P2`, `※BP04-CR06P3`
