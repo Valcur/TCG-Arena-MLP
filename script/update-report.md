@@ -1,6 +1,6 @@
-# Mise à jour des cartes MLP — 2026-12-06 15:38 UTC
+# Mise à jour des cartes MLP — 2026-12-13 21:31 UTC
 
-Export ponyrec du 2026-12-06T15:38:33+00:00
+Export ponyrec du 2026-12-13T21:31:34+00:00
 
 | | |
 |---|---|
